@@ -9,7 +9,7 @@ This page covers the printed mechanical parts that turn the servo's motion into 
 
 All dimensions in this document were measured directly from the STL files. Units are millimetres.
 
-> **Not included yet:** the wings, the base or housing that sits in the pot, and the servo mount. *(TODO: add these STL or SVG files, or link to where they come from.)*
+<!-- > **Not included yet:** the wings, the base or housing that sits in the pot, and the servo mount. *(TODO: add these STL or SVG files, or link to where they come from.)* -->
 
 ---
 
@@ -52,8 +52,8 @@ The two posts are mirror images of each other: the posts sit on opposite edges o
 | Lower hub | Stepped socket of ~Ø 4.75–5 mm with a Ø 2 mm center hole, in the bottom ~5 mm |
 
 Despite the file name, the outside diameter measures **12 mm**; the height is 11 mm.
-
-The lower hub is about the size of a micro servo's output spline, and the Ø 2 mm hole fits the servo's horn screw. The Ø 6 mm upper bore matches the Ø 6 mm peg on the rods. *(TODO: confirm how the gear, servo and rods connect in your build. See [Assembly](#assembly).)*
+<!-- 
+The lower hub is about the size of a micro servo's output spline, and the Ø 2 mm hole fits the servo's horn screw. The Ø 6 mm upper bore matches the Ø 6 mm peg on the rods. *(TODO: confirm how the gear, servo and rods connect in your build. See [Assembly](#assembly).)* -->
 
 ---
 
@@ -95,7 +95,7 @@ These are starting points for PLA on a 0.4 mm nozzle FDM printer.
 
 ## Assembly
 
-*(TODO: confirm and fill in with photos. The steps below follow how the parts appear to fit together.)*
+<!-- *(TODO: confirm and fill in with photos. The steps below follow how the parts appear to fit together.)* -->
 
 1. **Clean up the parts.** Remove supports, clear the wing slots and test-fit each rod peg in the gear bore.
 2. **Mount the gear on the servo.** Press the gear's lower hub onto the servo output spline and secure it with the servo horn screw through the Ø 2 mm hole.

@@ -18,8 +18,8 @@ Most servo examples snap from angle A to angle B. Real wings don't move like tha
 
 | Doc | What's inside |
 |---|---|
-| 📘 **[Firmware guide](docs/GUIDE.md)** | How the code works: 180° vs 360° servos, the servo pulse protocol, fixed-point smoothstep easing, calibration and troubleshooting |
-| 🔩 **[Hardware guide](docs/HARDWARE.md)** | The 3D-printed parts (hinge posts and gear), print settings, fit and tolerance tips, and assembly steps |
+| 📘 **[Firmware guide](docs/Guide.md)** | How the code works: 180° vs 360° servos, the servo pulse protocol, fixed-point smoothstep easing, calibration and troubleshooting |
+| 🔩 **[Hardware guide](docs/3D-Printing.md)** | The 3D-printed parts (hinge posts and gear), print settings, fit and tolerance tips, and assembly steps |
 | 🧊 **[3D models](models/)** | STL files ready to slice |
 | 📄 **[License](LICENSE)** | MIT |
 
@@ -29,9 +29,9 @@ New here? Start with the [Quick start](#quick-start), then read the guides.
 
 | Part | Notes |
 |---|---|
-| ESP32 dev board | Any esp-hal-supported chip with a free **GPIO6**. *(TODO: name your exact board, e.g. ESP32-C3 SuperMini)* |
-| Hobby micro servo | SG90 / MG90S-class, 5 V. **Must be a 180° (positional) servo, not a 360° continuous one.** See [180° vs 360°](docs/GUIDE.md#0-choosing-a-servo-180-vs-360). *(TODO: confirm model)* |
-| 3D-printed parts | Wing hinge posts and a 10-tooth drive gear. STLs in [`models/`](models); print guide in [docs/HARDWARE.md](docs/HARDWARE.md) |
+| ESP32-C6 dev board | Any esp-hal-supported chip with a free **GPIO6**.|
+| Hobby micro servo | SG90 / MG90S-class, 5 V. **Must be a 180° (positional) servo, not a 360° continuous one.** See [180° vs 360°](docs/Guide.md#0-choosing-a-servo-180-vs-360). *(TODO: confirm model)* |
+| 3D-printed parts | Wing hinge posts and a 10-tooth drive gear. STLs in [`models/`](models); print guide in [docs/3D-Printing.md](docs/3D-Printing.md) |
 | Butterfly wings | Thin sheet wings that slot into the hinge posts |
 | Breadboard, jumpers, USB cable | |
 | Flower pot + moss | Optional, but it's what makes the demo |
@@ -86,13 +86,13 @@ loop {
 | Wider wings | Raise the target angle (`45` → `70`) |
 | A "breathing" idle | Small moves: `0 → 10 → 0` with long holds |
 | Random, more natural rhythm | Vary `ms` and the hold time each loop |
-| Servo buzzes at the ends | Adjust the pulse range in `angle_to_us` (see [docs](docs/GUIDE.md#calibrating-your-servo)) |
+| Servo buzzes at the ends | Adjust the pulse range in `angle_to_us` (see [docs](docs/Guide.md#calibrating-your-servo)) |
 
 ## How it works
 
 The short version: a servo reads the **width** of a pulse that repeats every 20 ms. About 0.5 ms means 0° and about 2.4 ms means 180°. The firmware converts angles to pulse widths, then moves along an S-shaped curve so the motion eases in and out.
 
-The full explanation, including the fixed-point math, timing and the trade-offs of bit-banging, is in **[docs/GUIDE.md](docs/GUIDE.md)**.
+The full explanation, including the fixed-point math, timing and the trade-offs of bit-banging, is in **[docs/Guide.md](docs/Guide.md)**.
 
 ## Project structure
 
