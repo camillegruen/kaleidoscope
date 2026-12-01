@@ -1,6 +1,6 @@
 # How it works
 
-This document explains the firmware in `src/main.rs`, covering how a servo is driven and why the wing motion looks natural. It is written for readers who are comfortable with Rust and new to embedded work.
+This document explains the firmware in `src/bin/main.rs`, covering how a servo is driven and why the wing motion looks natural. It is written for readers who are comfortable with Rust and new to embedded work.
 
 - [0. Choosing a servo: 180° vs 360°](#0-choosing-a-servo-180-vs-360)
 - [1. The servo protocol](#1-the-servo-protocol)
